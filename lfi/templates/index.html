@@ -1,0 +1,9 @@
+<h2>Document Viewer</h2>
+
+<ul>
+    {% for file in files %}
+        <li>
+            <a href="/view?file={{ file }}">{{ file }}</a>
+        </li>
+    {% endfor %}
+</ul>

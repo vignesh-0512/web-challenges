@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Join Our Team</h2>
+<p>We’re always looking for talented people. Apply below 👇</p>
+
+<form method="POST">
+    <label>Name</label>
+    <input type="text" name="name" placeholder="Enter your name">
+
+    <label>Cover Letter</label>
+    <textarea name="cover_letter" rows="5" placeholder="Tell us about yourself..."></textarea>
+
+    <button type="submit">Preview Application</button>
+</form>
+{% endblock %}

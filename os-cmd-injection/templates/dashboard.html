@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SysEye Monitor</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <header>
+            <h1>🖥️ SysEye Monitoring Dashboard</h1>
+            <p>Real-time system diagnostics panel</p>
+        </header>
+
+        <div class="grid">
+            <div class="card cpu">
+                <h3>CPU Usage</h3>
+                <div class="big">{{ cpu }}%</div>
+            </div>
+
+            <div class="card mem">
+                <h3>Memory Usage</h3>
+                <div class="big">{{ mem }}%</div>
+            </div>
+        </div>
+
+        <div class="panel">
+            <h2>🌐 Network Diagnostic Tool</h2>
+            <p>Enter a host/IP to test connectivity</p>
+
+            <form method="POST" action="/diagnose">
+                <input type="text" name="host" placeholder="e.g. 8.8.8.8 or localhost">
+                <button type="submit">Run Diagnostic</button>
+            </form>
+
+            {% if result %}
+            <div class="output">
+                <h3>Output:</h3>
+                <pre>{{ result }}</pre>
+            </div>
+            {% endif %}
+        </div>
+
+    </div>
+</body>
+</html>

@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Application Preview</h2>
+
+<div style="margin-top:20px;">
+    <p><strong>Name:</strong></p>
+    <div style="background:#f1f5f9; padding:12px; border-radius:8px;">
+        {{ name }}
+    </div>
+
+    <p style="margin-top:20px;"><strong>Cover Letter:</strong></p>
+    <div style="background:#f1f5f9; padding:15px; border-radius:8px; line-height:1.6;">
+        {{ cover_letter }}
+    </div>
+</div>
+
+<br>
+
+<div style="display:flex; gap:10px;">
+    <a href="/careers">
+        <button>⬅ Edit</button>
+    </a>
+
+    <button style="background:green;">Submit Application</button>
+</div>
+{% endblock %}

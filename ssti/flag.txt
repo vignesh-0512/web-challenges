@@ -1,0 +1,1 @@
+CTF{Exploted_ssti_succssfully}

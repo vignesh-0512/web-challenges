@@ -1,0 +1,35 @@
+Quarterly Sales Report - Q1 2026
+--------------------------------
+
+Region        Product        Units Sold    Revenue (USD)
+--------------------------------------------------------
+North         Laptop Pro     120           120000
+North         SmartPhone X   340           170000
+North         Tablet S       210           84000
+
+South         Laptop Pro     95            95000
+South         SmartPhone X   280           140000
+South         Tablet S       160           64000
+
+East          Laptop Pro     110           110000
+East          SmartPhone X   300           150000
+East          Tablet S       190           76000
+
+West          Laptop Pro     130           130000
+West          SmartPhone X   360           180000
+West          Tablet S       220           88000
+
+--------------------------------------------------------
+Total Units Sold: 2515
+Total Revenue:    1,507,000 INR
+--------------------------------------------------------
+
+Notes:
+- SmartPhone X continues to dominate sales across all regions.
+- West region showed the highest growth this quarter.
+- Tablet sales slightly decreased compared to last quarter.
+- Promotional campaigns planned for Q2 to boost tablet sales.
+
+Prepared by: Sales Analytics Team
+Approved by: Regional Manager
+Date: 19 March 2026

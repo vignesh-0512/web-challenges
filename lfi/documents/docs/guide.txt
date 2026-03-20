@@ -1,0 +1,41 @@
+Knowledge Portal User Guide
+---------------------------
+
+Welcome to the Company Knowledge Portal. This system allows employees to access internal documents, reports, and logs in a centralized location.
+
+Getting Started:
+1. Open the dashboard from your browser.
+2. Use the sidebar to navigate between categories such as Reports, Docs, and Logs.
+3. Click on any file to view its contents in the document viewer.
+
+Document Categories:
+- Reports: Contains business reports, financial summaries, and analytics data.
+- Docs: Includes user manuals, guidelines, and internal documentation.
+- Logs: Stores application logs and system activity records.
+
+Best Practices:
+- Always verify the document name before opening.
+- Do not share sensitive information outside the organization.
+- Avoid modifying system-generated files unless authorized.
+
+Search Function:
+- Use the search bar at the top to quickly locate documents.
+- Partial keywords can be used to filter results.
+
+Troubleshooting:
+- If a file does not open, ensure it exists in the correct category.
+- Contact the IT team if you encounter repeated access issues.
+- Refresh the page if content does not load properly.
+
+Security Guidelines:
+- Do not attempt to access restricted files.
+- Report any unusual behavior to the security team immediately.
+- Keep your login credentials confidential.
+
+Support:
+For assistance, contact:
+IT Helpdesk: support@company.local
+Extension: 1234
+
+Last Updated: March 2026
+Maintained by: IT Documentation Team

@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #e9f2ff, #f7f9fc);
+}
+
+/* Page title */
+h2 {
+    margin-bottom: 20px;
+    color: #1f2d3d;
+    font-size: 26px;
+    letter-spacing: 0.5px;
+}
+
+/* Card */
+.box {
+    width: 360px;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    border: 1px solid #e6e6e6;
+}
+
+/* Sub headings */
+h3 {
+    margin-bottom: 15px;
+    color: #2c3e50;
+}
+
+h4 {
+    margin-top: 15px;
+    color: #2c3e50;
+}
+
+/* Labels */
+label {
+    font-size: 13px;
+    color: #444;
+    font-weight: 500;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    margin-bottom: 15px;
+    border: 1px solid #d0d7de;
+    border-radius: 8px;
+    transition: 0.2s;
+    outline: none;
+}
+
+input:focus {
+    border-color: #2c7be5;
+    box-shadow: 0 0 0 3px rgba(44,123,229,0.15);
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 11px;
+    background: linear-gradient(135deg, #2c7be5, #1a5fd0);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.12);
+}
+
+/* Result box */
+pre {
+    margin-top: 10px;
+    padding: 12px;
+    background: #f6f8fa;
+    border: 1px solid #e1e4e8;
+    border-radius: 8px;
+    font-size: 13px;
+    overflow-x: auto;
+}
+
+/* Paragraph */
+p {
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+/* Divider */
+hr {
+    border: none;
+    height: 1px;
+    background: #eee;
+    margin: 15px 0;
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Server Monitor CTF</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <h1>🖥️ Server Monitoring Dashboard</h1>
+
+        <div class="cards">
+            <div class="card">
+                <h3>CPU Usage</h3>
+                <p>{{ cpu }}%</p>
+            </div>
+
+            <div class="card">
+                <h3>Memory Usage</h3>
+                <p>{{ mem }}%</p>
+            </div>
+        </div>
+
+        <hr>
+
+        <h2>📡 Network Diagnostic Tool</h2>
+
+        <form method="POST" action="/ping">
+            <input type="text" name="host" placeholder="Enter host (e.g. 8.8.8.8)" required>
+            <button type="submit">Ping</button>
+        </form>
+
+        {% if result %}
+        <div class="output">
+            <h3>Output:</h3>
+            <pre>{{ result }}</pre>
+        </div>
+        {% endif %}
+
+    </div>
+</body>
+</html>

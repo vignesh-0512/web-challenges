@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Knowledge Portal</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            display: flex;
+        }
+        .sidebar {
+            width: 250px;
+            background: #2c3e50;
+            color: white;
+            height: 100vh;
+            padding: 15px;
+        }
+        .sidebar h3 {
+            border-bottom: 1px solid #555;
+            padding-bottom: 5px;
+        }
+        .sidebar a {
+            color: #ecf0f1;
+            display: block;
+            padding: 5px;
+            text-decoration: none;
+        }
+        .sidebar a:hover {
+            background: #34495e;
+        }
+        .main {
+            flex: 1;
+            padding: 20px;
+        }
+        .viewer {
+            background: #f4f4f4;
+            padding: 15px;
+            border-radius: 5px;
+            height: 400px;
+            overflow: auto;
+        }
+        .topbar {
+            margin-bottom: 10px;
+        }
+        input {
+            padding: 5px;
+            width: 300px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>Portal</h2>
+
+    {% for category, files in structure.items() %}
+        <h3>{{ category }}</h3>
+        {% for f in files %}
+            <a href="/open?file={{ category.lower() }}/{{ f }}">{{ f }}</a>
+        {% endfor %}
+    {% endfor %}
+</div>
+
+<div class="main">
+    <div class="topbar">
+        <input type="text" placeholder="Search documents...">
+    </div>
+
+    <h2>Document Viewer</h2>
+
+    <div class="viewer">
+        {% if content %}
+            <pre>{{ content }}</pre>
+        {% else %}
+            <p>Select a file to view</p>
+        {% endif %}
+    </div>
+</div>
+
+</body>
+</html>
