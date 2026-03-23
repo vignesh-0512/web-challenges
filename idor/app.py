@@ -14,7 +14,7 @@ students = {
     1: {"name": "Alice", "marks": 85, "department": "CS"},
     2: {"name": "Bob", "marks": 90, "department": "IT"},
     3: {"name": "Charlie", "marks": 78, "department": "ECE"},
-    -1: {"name": "Admin", "flag": "CTF{IDOR_ADMIN_ACCESS}"}
+    -1: {"name": "Admin", "flag": "PEPxCyber{1d0r_expl0it3d"}
 }
 
 # helper: md5 hash of id
